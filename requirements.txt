@@ -1,0 +1,6 @@
+streamlit>=1.25
+pandas
+mlxtend
+plotly
+networkx
+pyvis
